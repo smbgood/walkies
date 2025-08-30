@@ -13,3 +13,20 @@ config_version=5
 config/name="Walkies"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="res://icon.svg"
+run/main_scene="res://scenes/Main.tscn"
+
+[input]
+
+attack={
+"deadzone": 0.5,
+"events": [
+{
+"type": "input_event_key",
+"physical_keycode": 32,
+"keycode": 0,
+"unicode": 0,
+"echo": false,
+"pressed": false
+}
+]
+}

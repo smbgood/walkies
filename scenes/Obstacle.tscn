@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://obstacle-0001"]
+
+[sub_resource type="BoxMesh" id="1"]
+size = Vector3(0.8, 0.8, 0.8)
+
+[node name="Obstacle" type="StaticBody3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = BoxShape3D.new()

@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://pickup-0001"]
+
+[sub_resource type="SphereMesh" id="1"]
+radius = 0.25
+
+[node name="Pickup" type="Area3D"]
+groups = ["pickups"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SphereShape3D.new()
