@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://main-scene-0001"]
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1_j2a6e")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.866025, 0.5, 0, -0.5, 0.866025, 0, 6, -8)
+current = true
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, 0, -0.5, -0.25, 0.866025, -0.433013, 0.433013, 0.5, 0.75, 0, 5, 0)
+
+[ext_resource type="Script" path="res://scripts/Main.gd" id="1_j2a6e"]
